@@ -48,10 +48,6 @@ Volatilidade anual: 18.72%
 | WEGE3.SA | 0,00%    |
 | AXIA3.SA | 0,00%    |
 
-#### Fronteira Eficiente
-
-![[Pasted image 20261121105059.png]]
-
 ### 12 meses (01/01/2024 - 31/12/2024) (252 dias)
 
 #### Matriz de Correlação
@@ -103,10 +99,6 @@ Volatilidade anual: 18.09%
 | B3SA3.SA | 0,00%    |
 | AXIA3.SA | 0,00%    |
 
-#### Fronteira Eficiente
-
-![[Pasted image 20261121105515.png]]
-
 ### 3 Anos (01/01/2022 - 31/12/2024) (750 dias)
 
 #### Matriz de Correlação
@@ -157,10 +149,6 @@ Volatilidade anual: 22.17%
 | ITUB4.SA | 0,00%    |
 | BBDC4.SA | 0,00%    |
 | AXIA3.SA | 0,00%    |
-
-#### Fronteira Eficiente
-
-![[Pasted image 20261121105921.png]]
 
 ### Carteira 1/n
 
