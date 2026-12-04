@@ -58,6 +58,7 @@ Os dados são consultados durante a execução e dependem da disponibilidade dos
 | `Markowitz.ipynb` | Notebook com coleta dos dados, otimizações, backtesting e gráficos |
 | `requirements.txt` | Bibliotecas necessárias à execução |
 | `README.md` | Apresentação do projeto e instruções |
+| `Resultados.md` | Apresentação dos Resultados do trabalho |
 
 ## Escopo e limitações
 
